@@ -1,0 +1,31 @@
+{
+  "name": "clone-tabnews-1-checkpoint",
+  "version": "1.0.0",
+  "description": "Parei na aula 73 (antes de entrar em variáveis de ambiente) para refazer todo o projeto sozinho.",
+  "main": "index.js",
+  "scripts": {
+    "dev": "next dev",
+    "test": "jest",
+    "test:watch": "jest --watchAll"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/samuelgamaral/clone-tabnews-1-checkpoint.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/samuelgamaral/clone-tabnews-1-checkpoint/issues"
+  },
+  "homepage": "https://github.com/samuelgamaral/clone-tabnews-1-checkpoint#readme",
+  "dependencies": {
+    "next": "^16.2.9",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7"
+  },
+  "devDependencies": {
+    "jest": "^30.4.2"
+  }
+}
